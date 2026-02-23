@@ -8,7 +8,7 @@ import java.util.List;
 public class Main {
     public static void main(String[] args) {
         var script = new Script(List.of(
-                new ReplaceFirstTextCommand("hello", "yo"),
+                new ReplaceFirstTextCommand("hello", "aften"),
                 new CapitalizeWordsTextCommand(),
                 new WrapTextCommand("[", "]")
         ));
